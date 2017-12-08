@@ -3,4 +3,4 @@
 # Bienvenido a Ciudad Activa
 
 1. Instalacion
-2. Configuracion
+2. [Configuración](https://github.com/martinnicolas/ca/wiki/Configuraci%C3%B3n)
