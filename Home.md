@@ -4,7 +4,8 @@
 
 # Bienvenido a Ciudad Activa
 
-Ciudad Activa es una comunidad de usuarios abierta, una herramienta para reclamar a sus funcionarios por una ciudad mejor. Proporciona una plataforma para la creación y publicación de reclamos a todos los ciudadanos que se encuentren registrados mediante la creación de una cuenta.
+Ciudad Activa es una comunidad de usuarios abierta, una herramienta para reclamar a sus funcionarios por una ciudad mejor. Proporciona una plataforma para la creación y publicación de reclamos a todos los ciudadanos que se encuentren registrados mediante la creación de una cuenta.<br>
+La plataforma se encuentra en estado <b>pre alpha</b>, y en proceso de documentación y desarrollo.
 
 ## Requerimientos
 
