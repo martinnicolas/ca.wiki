@@ -2,8 +2,7 @@
 
 # Bienvenido a Ciudad Activa
 
-Ciudad Activa es una plataforma para la creación y publicación de reclamos por todos aquellos usuarios<br>
-registrados
+Ciudad Activa es una plataforma para la creación y publicación de reclamos por todos aquellos usuarios registrados
 
 ## Requerimientos
 
