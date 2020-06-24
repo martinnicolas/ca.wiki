@@ -1,5 +1,5 @@
 <p align="center"> 
-<img src="https://github.com/martinnicolas/ca/blob/postgresql_branch/app/assets/images/logot.png" alt="Ciudad Activa"/> 
+<img src="https://github.com/martinnicolas/ca/blob/master/app/assets/images/logot.png" alt="Ciudad Activa"/> 
 </p>
 
 # Bienvenido a Ciudad Activa
